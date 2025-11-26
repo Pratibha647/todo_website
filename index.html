@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Auth Container -->
+        <div class="auth-container active" id="authContainer">
+            <h1>Todo App</h1>
+            <div class="message" id="authMessage"></div>
+            
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter username">
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter password">
+            </div>
+            
+            <button class="btn-primary" id="authButton" onclick="handleAuth()">Sign In</button>
+            <div class="toggle-auth" onclick="toggleAuthMode()">
+                <span id="toggleText">Don't have an account? Sign Up</span>
+            </div>
+        </div>
+
+        <!-- Todo Container -->
+        <div class="todo-container" id="todoContainer">
+            <div class="header">
+                <h1>My Todos</h1>
+                <button class="btn-danger" onclick="handleSignOut()">Sign Out</button>
+            </div>
+            
+            <div class="message" id="todoMessage"></div>
+            
+            <div class="todo-input-container">
+                <input type="text" id="newTodo" placeholder="Add a new todo...">
+                <button class="btn-primary" onclick="addTodo()">Add</button>
+            </div>
+            
+            <ul class="todo-list" id="todoList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
